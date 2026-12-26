@@ -72,6 +72,7 @@ test("dynamic table", async ({ page }) => {
     }
     console.log(arr1[1].join());
     //await page.waitForTimeout(3000);
+    //await page.waitForTimeout(3000);
 })
 
 test.only("Money Control table", async ({ page }) => {
